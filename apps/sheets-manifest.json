@@ -2,6 +2,7 @@
   "name": "New Google Sheet",
   "short_name": "New Sheet",
   "start_url": "sheets-new.html",
+  "scope": "sheets-new.html",
   "display": "standalone",
   "background_color": "#0F9D58",
   "theme_color": "#0F9D58",
