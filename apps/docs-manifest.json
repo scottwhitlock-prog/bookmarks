@@ -1,0 +1,15 @@
+{
+  "name": "New Google Doc",
+  "short_name": "New Doc",
+  "start_url": "docs-new.html",
+  "display": "standalone",
+  "background_color": "#4285F4",
+  "theme_color": "#4285F4",
+  "icons": [
+    {
+      "src": "docs-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
